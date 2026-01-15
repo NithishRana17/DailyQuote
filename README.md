@@ -166,7 +166,7 @@ The widget uses Jetpack Glance and updates whenever new quotes are fetched.
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-repo/daily-quote.git
+git clone https://github.com/NithishRana17/DailyQuote.git
 cd daily-quote
 ```
 
@@ -241,23 +241,11 @@ app/src/main/java/com/dailyquotes/
 ## 🛠️ AI Tools Used
 
 This app was built with the help of AI coding assistants:
-- **Claude Code** - For architecture decisions and code generation
-- **Cursor** - For rapid development and debugging
-
----
-
-## ⚠️ Known Limitations
-
-- Password reset requires email verification
-- Widget may take up to 15 minutes to refresh on some devices
-- Offline mode shows cached quotes only
-
----
+- **Claude Opus 4.5 Model && Gemini 3 pro (High)** - For architecture decisions and code generation
+- **Anti-gravity** - For rapid development and debugging
 
 ## 📄 License
 
 This project is for demonstration purposes.
 
 ---
-
-**Built with ❤️ using Jetpack Compose and Supabase**
