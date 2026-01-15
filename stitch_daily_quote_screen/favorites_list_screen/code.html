@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Collections Screen</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#359EFF", "primary-soft": "#4f4fbb", "background-light": "#f5f7f8", "background-dark": "#0f1923", "surface-dark": "#191933", "surface-light": "#ffffff"}, fontFamily: {display: "Plus Jakarta Sans"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl">
+<header class="sticky top-0 z-10 flex items-center justify-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm px-6 py-4 pt-12 border-b border-gray-200 dark:border-gray-800">
+<h2 class="text-xl font-bold tracking-tight text-center">Collections</h2>
+</header>
+<main class="flex-1 px-4 py-6 space-y-6">
+<div class="relative px-2">
+<div class="relative flex items-center w-full h-12 rounded-xl focus-within:shadow-md bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden">
+<div class="grid place-items-center h-full w-12 text-gray-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="peer h-full w-full outline-none text-sm text-gray-700 dark:text-gray-200 pr-2 bg-transparent placeholder-gray-400 dark:placeholder-gray-500 border-none focus:ring-0" id="search" placeholder="Search collections..." type="text"/>
+</div>
+</div>
+<div class="group relative flex flex-col justify-end overflow-hidden rounded-2xl bg-primary p-6 shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:scale-[1.01] active:scale-[0.99] cursor-pointer h-48">
+<div class="absolute inset-0 bg-gradient-to-br from-primary via-blue-500 to-primary-soft opacity-100"></div>
+<div class="absolute -right-8 -top-8 h-40 w-40 rounded-full bg-white/10 blur-3xl"></div>
+<div class="absolute bottom-0 right-0 h-24 w-24 rounded-full bg-white/10 blur-2xl"></div>
+<div class="relative z-10">
+<div class="mb-4 flex items-start justify-between">
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-white/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-white text-2xl filled">favorite</span>
+</div>
+<span class="rounded-full bg-white/20 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-md">Primary</span>
+</div>
+<h3 class="text-2xl font-bold text-white tracking-tight">Favorites</h3>
+<p class="text-blue-100 text-sm font-medium mt-1">128 Quotes</p>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-800 dark:text-white mb-4 px-1">My Collections</h3>
+<div class="grid grid-cols-2 gap-4 pb-20">
+<div class="group relative flex flex-col justify-between gap-4 rounded-2xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-gray-100 dark:border-gray-800 transition-all hover:shadow-md hover:-translate-y-1 cursor-pointer">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-purple-50 dark:bg-purple-900/20 text-purple-600 dark:text-purple-300">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Motivation</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">42 items</p>
+</div>
+</div>
+<div class="group relative flex flex-col justify-between gap-4 rounded-2xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-gray-100 dark:border-gray-800 transition-all hover:shadow-md hover:-translate-y-1 cursor-pointer">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-teal-50 dark:bg-teal-900/20 text-teal-600 dark:text-teal-300">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Wisdom</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">18 items</p>
+</div>
+</div>
+<div class="group relative flex flex-col justify-between gap-4 rounded-2xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-gray-100 dark:border-gray-800 transition-all hover:shadow-md hover:-translate-y-1 cursor-pointer">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-orange-50 dark:bg-orange-900/20 text-orange-600 dark:text-orange-300">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Philosophy</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">35 items</p>
+</div>
+</div>
+<div class="group relative flex flex-col justify-between gap-4 rounded-2xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-gray-100 dark:border-gray-800 transition-all hover:shadow-md hover:-translate-y-1 cursor-pointer">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-50 dark:bg-indigo-900/20 text-indigo-600 dark:text-indigo-300">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Inspiration</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">22 items</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-[90px] left-0 right-0 z-40 mx-auto w-full max-w-md px-6 pointer-events-none">
+<div class="flex justify-end">
+<button class="pointer-events-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-xl shadow-primary/30 hover:bg-primary-soft transition-all hover:scale-105 active:scale-95 focus:outline-none focus:ring-4 focus:ring-primary/20">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 z-50 border-t border-gray-200 bg-white/95 px-6 pb-6 pt-3 backdrop-blur-md dark:border-gray-800 dark:bg-surface-dark/95 max-w-md mx-auto">
+<div class="flex items-center justify-around">
+<a class="flex flex-col items-center gap-1 p-2 text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">wb_sunny</span>
+<span class="text-[10px] font-medium tracking-wide">Quotes</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary" href="#">
+<span class="material-symbols-outlined filled">grid_view</span>
+<span class="text-[10px] font-medium tracking-wide">Collections</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

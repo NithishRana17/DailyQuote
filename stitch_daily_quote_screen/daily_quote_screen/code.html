@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daily Quote</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#359EFF",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                        "accent-purple": "#7c3aed"
+                    },
+                    fontFamily: {
+                        display: "Plus Jakarta Sans",
+                        serif: ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        lg: "1rem",
+                        xl: "1.5rem",
+                        full: "9999px"
+                    }
+                }
+            }
+        };
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased overflow-hidden selection:bg-primary selection:text-white">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+<div class="absolute -top-[20%] -right-[10%] w-[500px] h-[500px] bg-accent-purple/20 rounded-full blur-[120px] opacity-60"></div>
+<div class="absolute -bottom-[10%] -left-[10%] w-[600px] h-[600px] bg-primary/20 rounded-full blur-[100px] opacity-50"></div>
+</div>
+<div class="relative z-10 flex items-center justify-between p-6 pt-12">
+<h2 class="text-white/60 text-xs font-semibold tracking-[0.25em] uppercase">Daily Inspiration</h2>
+<div class="flex items-center gap-3">
+<button class="group flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-all active:scale-95">
+<span class="material-symbols-outlined text-white transition-colors group-hover:text-primary/80" style="font-variation-settings: 'FILL' 0, 'wght' 400;">
+                        share
+                    </span>
+</button>
+<button class="group flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-all active:scale-95">
+<span class="material-symbols-outlined text-white transition-colors group-hover:text-red-400" style="font-variation-settings: 'FILL' 0, 'wght' 400;">
+                        favorite
+                    </span>
+</button>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex flex-col justify-center items-center px-6 w-full max-w-2xl mx-auto">
+<div class="flex flex-col items-center justify-center gap-8 pb-20">
+<span class="material-symbols-outlined text-primary/40 text-5xl mb-2">format_quote</span>
+<h1 class="font-serif text-white text-[36px] md:text-[48px] font-medium italic leading-[1.15] text-center tracking-normal drop-shadow-sm">
+                    "The only way to do great work is to love what you do."
+                </h1>
+<div class="flex items-center gap-4 mt-2">
+<div class="h-[1px] w-12 bg-white/20"></div>
+<h2 class="font-serif text-white/80 text-xl font-normal tracking-wide">Steve Jobs</h2>
+<div class="h-[1px] w-12 bg-white/20"></div>
+</div>
+<div class="mt-8">
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/25 transition-all transform active:scale-95 text-white text-base font-bold tracking-wide group">
+<span class="mr-2">Get New Quote</span>
+<span class="material-symbols-outlined text-lg transition-transform group-hover:rotate-180">refresh</span>
+</button>
+</div>
+</div>
+</div>
+<div class="relative z-20 w-full bg-background-dark/80 backdrop-blur-xl border-t border-white/5 pb-6 pt-2">
+<div class="flex items-center justify-around h-16 max-w-md mx-auto">
+<button class="flex flex-col items-center justify-center gap-1 text-primary w-full group">
+<div class="relative p-1">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1, 'wght' 400;">
+                            light_mode
+                        </span>
+<div class="absolute inset-0 bg-primary/20 blur-lg rounded-full opacity-50"></div>
+</div>
+<span class="text-[10px] font-medium tracking-wide">Today</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-white/40 hover:text-white/80 w-full transition-colors group">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1, 'wght' 400;">
+                        favorite
+                    </span>
+<span class="text-[10px] font-medium tracking-wide">Favorites</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

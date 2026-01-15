@@ -1,0 +1,61 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+/build
+
+# Local configuration file
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.navigation/
+captures/
+
+# External native build
+.externalNativeBuild
+.cxx/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+build_log*.txt
+
+# PDF and temp files
+*.pdf
+pdf_content.txt
+
+# WhatsApp images (temp)
+WhatsApp*.jpeg
+WhatsApp*.jpg
+
+# Keystore
+*.jks
+*.keystore
+
+# Gemini/AI artifacts
+.gemini/
