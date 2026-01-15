@@ -187,6 +187,12 @@ The app comes pre-configured with Supabase credentials in `Constants.kt`. For yo
 
 ---
 
+## Stitch Designs
+
+### This app was designed in Stitch - A AI Design Tool from Google.
+
+### For Designs [Click Here](https://stitch.withgoogle.com/projects/4427227568614514742)
+
 ## 📱 App Walkthrough
 
 ### First Launch
